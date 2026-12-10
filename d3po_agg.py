@@ -34,7 +34,7 @@ PAPER = {
     },
 }
 # Paper SP scales per env; HV and EU scales are the same for all envs.
-SP_SCALE = {"mo-humanoid-v5": 1e4, "mo-hopper-v5": 1e2, "mo-ant-v5": 1e3}
+SP_SCALE = {"mo-humanoid-v5": 1e4, "mo-hopper-2d-v4": 1e2, "mo-ant-2d-v4": 1e3}
 METRIC_ROWS = [
     ("hypervolume", "HV", 1e5),
     ("expected_utility", "EU", 1e2),
@@ -65,7 +65,7 @@ def main(results_dir: str):
     for env, cond, m in per_seed:
         pass  # per-seed table goes to CSV only
 
-    for env in ["mo-hopper-v5", "mo-ant-v5", "mo-humanoid-v5"]:
+    for env in ["mo-hopper-2d-v4", "mo-ant-2d-v4", "mo-humanoid-v5"]:
         for met_key, mname, scale in METRIC_ROWS:
             for cond in CONDITIONS:
                 ms = cells.get((env, cond), [])
