@@ -18,8 +18,8 @@ import numpy as np
 
 REF_POINTS = {
     "mo-humanoid-v5": [-100.0, -100.0],
-    "mo-ant-v5": [-100.0, -100.0],
-    "mo-hopper-v5": [-100.0, -100.0],
+    "mo-ant-2d-v4": [-100.0, -100.0],
+    "mo-hopper-2d-v4": [-100.0, -100.0],
 }
 NUM_EVAL_ENVS = 16
 EPISODES = 1024
