@@ -36,7 +36,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 image = (
     modal.Image.debian_slim(python_version="3.11")
-    .apt_get("install", ["git"])
+    .apt_install("git")
     # torch 2.6.0 CPU wheel (paper's pin) - avoids a 2.5 GB CUDA download
     .pip_install("torch==2.6.0", extra_options="--index-url https://download.pytorch.org/whl/cpu")
     .pip_install(
