@@ -41,7 +41,6 @@ image = (
     .pip_install("torch==2.6.0", extra_options="--index-url https://download.pytorch.org/whl/cpu")
     .pip_install(
         "gymnasium==1.0.0",          # authors' requirements.txt @ a119ee1a
-        "mo_gymnasium==1.3.1",
         "morl_baselines==1.1.0",
         "func_to_script==0.1.0",
         "numpy==2.3.3",
@@ -54,6 +53,10 @@ image = (
         "tensorboard",               # imported at module level by ppo/ppo.py
         "mujoco>=3.2,<3.6",          # not in authors' requirements.txt; needed by the v5 envs
     )
+    # mo_gymnasium 1.3.1 declares numpy<2.0, but the authors' frozen env ran it with
+    # numpy 2.3.3 (their requirements.txt). Keep their pin; skip mo_gymnasium's
+    # dependency check - its deps (gymnasium, numpy, scipy) are pinned above.
+    .pip_install("mo_gymnasium==1.3.1", extra_options="--no-deps")
     .add_local_dir(HERE, "/root", ignore=modal.FilePatternMatcher("**/*.venv*"))
 )
 
