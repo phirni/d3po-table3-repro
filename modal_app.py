@@ -41,7 +41,6 @@ image = (
     .pip_install("torch==2.6.0", extra_options="--index-url https://download.pytorch.org/whl/cpu")
     .pip_install(
         "gymnasium==1.0.0",          # authors' requirements.txt @ a119ee1a
-        "morl_baselines==1.1.0",
         "func_to_script==0.1.0",
         "numpy==2.3.3",
         "scipy==1.16.2",
@@ -52,10 +51,21 @@ image = (
         "matplotlib==3.10.6",
         "tensorboard",               # imported at module level by ppo/ppo.py
         "mujoco>=3.2,<3.6",          # not in authors' requirements.txt; needed by the v5 envs
+        # Explicit deps of the two --no-deps packages below (both declare
+        # numpy<2.0, but the authors' frozen env ran numpy 2.3.3 - stale metadata).
+        "pygame>=2.1.3",             # mo_gymnasium base dep
+        "pymoo>=0.6.0",              # morl_baselines hypervolume
+        "wandb>=0.14.0",
+        "moviepy",
+        "seaborn",
+        "cvxpy",
+        "fire",
     )
-    # mo_gymnasium 1.3.1 declares numpy<2.0, but the authors' frozen env ran it with
-    # numpy 2.3.3 (their requirements.txt). Keep their pin; skip mo_gymnasium's
-    # dependency check - its deps (gymnasium, numpy, scipy) are pinned above.
+    # morl_baselines and mo_gymnasium both declare numpy<2.0, but the authors'
+    # frozen requirements.txt ran them with numpy 2.3.3, so their constraint
+    # metadata is stale. Keep the authors' pins; install these two without
+    # re-checking deps, and satisfy their deps explicitly above.
+    .pip_install("morl_baselines==1.1.0", extra_options="--no-deps")
     .pip_install("mo_gymnasium==1.3.1", extra_options="--no-deps")
     .add_local_dir(HERE, "/root", ignore=modal.FilePatternMatcher("**/*.venv*"))
 )
