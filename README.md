@@ -67,7 +67,10 @@ lr 3e-4, γ_train=0.995, γ_eval=0.99, GAE λ=0.95, clip 0.2, entropy 0, vf 0.5,
 advantages/rewards normalized, vf-clip off, lr not annealed, 2×64 tanh nets,
 logstd init −1 (the code uses −1 for all continuous envs), Dirichlet(1) preferences
 resampled on episode end, distractor = ω + N(0, 0.1²) L1-normalized.
-All three Table-4 envs (`mo-hopper-v5`, `mo-ant-v5`, `mo-humanoid-v5`) are 2-objective → 1.5e6 steps.
+All three Table-4 envs are 2-objective → 1.5e6 steps each:
+`mo-hopper-2d-v4`, `mo-ant-2d-v4`, `mo-humanoid-v5` (Humanoid is natively
+2-objective; the bare `mo-hopper-v5`/`mo-ant-v5` ids are the paper's 3-objective
+'-3d' envs and will assert-fail).
 
 ## The two code/paper discrepancies, and what we do
 
@@ -115,6 +118,12 @@ nothing.
    packages' deps explicitly (pygame, pymoo, wandb, moviepy, seaborn, cvxpy, fire).
    If a runtime ImportError appears from either, fall back to `numpy==1.26.4`
    and drop the `--no-deps`.
+8. Env ids: the paper's "Hopper-2d"/"Ant-2d" map to `mo-hopper-2d-v4`/`mo-ant-2d-v4`
+   (labels match the ids verbatim; both are registered in the pinned mo_gymnasium
+   1.3.1). mo_gymnasium 1.3.1 also registers renamed equivalents `mo-*-2obj-v5`
+   (same 2-objective reward structure, v5 physics + contact forces). If you prefer
+   the v5 variants, override with `--envs "mo-hopper-2obj-v5,mo-ant-2obj-v5,mo-humanoid-v5"`;
+   d3po_eval.py's REF_POINTS must then gain those two keys.
 
 ## What this can and cannot establish
 
