@@ -17,20 +17,20 @@ import numpy as np
 CONDITIONS = ["full", "no_lsw", "no_diversity"]
 
 PAPER = {
-    "mo-humanoid-v5": {
-        "hypervolume": {"full": (3.76, 0.11), "no_lsw": (1.50, 0.17), "no_diversity": (2.32, 0.05)},
-        "expected_utility": {"full": (5.11, 0.09), "no_lsw": (2.87, 0.22), "no_diversity": (3.83, 0.05)},
-        "sparsity": {"full": (0.003, 0.001), "no_lsw": (0.0, None), "no_diversity": (0.0, None)},
-    },
-    "mo-hopper-v5": {
+    "mo-hopper-2d-v4": {
         "hypervolume": {"full": (1.30, 0.03), "no_lsw": (1.23, 0.03), "no_diversity": (1.22, 0.06)},
         "expected_utility": {"full": (2.47, 0.01), "no_lsw": (2.38, 0.05), "no_diversity": (2.42, 0.05)},
         "sparsity": {"full": (0.26, 0.31), "no_lsw": (0.08, 0.02), "no_diversity": (0.04, 0.02)},
     },
-    "mo-ant-v5": {
+    "mo-ant-2d-v4": {
         "hypervolume": {"full": (1.91, 0.18), "no_lsw": (1.53, 0.11), "no_diversity": (1.86, 0.07)},
         "expected_utility": {"full": (3.14, 0.21), "no_lsw": (2.71, 0.13), "no_diversity": (3.09, 0.06)},
         "sparsity": {"full": (0.66, 0.40), "no_lsw": (0.18, 0.07), "no_diversity": (0.36, 0.09)},
+    },
+    "mo-humanoid-v5": {
+        "hypervolume": {"full": (3.76, 0.11), "no_lsw": (1.50, 0.17), "no_diversity": (2.32, 0.05)},
+        "expected_utility": {"full": (5.11, 0.09), "no_lsw": (2.87, 0.22), "no_diversity": (3.83, 0.05)},
+        "sparsity": {"full": (0.003, 0.001), "no_lsw": (0.0, None), "no_diversity": (0.0, None)},
     },
 }
 # Paper SP scales per env; HV and EU scales are the same for all envs.
