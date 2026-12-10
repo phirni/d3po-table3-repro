@@ -126,7 +126,7 @@ def main(
     cond_list = conditions.split(",") if conditions else []
     seed_list = [int(s) for s in seeds.split(",")] if seeds else []
     if pilot:
-        env_list, cond_list, seed_list = ["mo-hopper-v5"], ["full"], [1]
+        env_list, cond_list, seed_list = [ENVS[0]], ["full"], [1]
     specs = [(e, c, s, steps, alpha, lambda_div, norm_obs)
              for e in env_list for c in cond_list for s in seed_list]
     if sensitivity:
