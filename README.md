@@ -108,12 +108,13 @@ nothing.
 5. `normalize_observations=True` per the paper (code default is False) — see table above.
 6. Eval reproduces `eval_morl.py` **including its quirk**: obs re-normalized without the
    ±10 clip the training wrapper applies. Replicated as-is.
-7. Dependency install: `mo_gymnasium==1.3.1` is installed with `--no-deps`. Its metadata
-   declares `numpy<2.0`, but the authors' own frozen `requirements.txt` pairs it with
-   `numpy==2.3.3` (a clean resolve of their freeze is impossible); we keep their pins and
-   install `mo_gymnasium` without re-checking deps, since everything it imports
-   (`gymnasium`, `numpy`, `scipy`) is pinned. If a runtime ImportError appears from
-   `mo_gymnasium`, fall back to `numpy==1.26.4` and drop the `--no-deps`.
+7. Dependency install: `morl_baselines==1.1.0` and `mo_gymnasium==1.3.1` are both
+   installed with `--no-deps`. Both declare `numpy<2.0` in their metadata, but the
+   authors' own frozen `requirements.txt` pairs them with `numpy==2.3.3` (a clean
+   resolve of their freeze is impossible); we keep their pins and satisfy the two
+   packages' deps explicitly (pygame, pymoo, wandb, moviepy, seaborn, cvxpy, fire).
+   If a runtime ImportError appears from either, fall back to `numpy==1.26.4`
+   and drop the `--no-deps`.
 
 ## What this can and cannot establish
 
