@@ -31,7 +31,8 @@ import sys
 import modal
 
 app = modal.App("d3po-table3-repro")
-vol = modal.Volume.from_name("d3po-table3-results", create_if_missing=True)
+# v2 volume: background persistence, no reliance on per-container commit
+vol = modal.Volume.from_name("d3po-table3-results", create_if_missing=True, version=2)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 image = (
