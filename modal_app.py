@@ -70,7 +70,8 @@ image = (
     .add_local_dir(HERE, "/root", ignore=modal.FilePatternMatcher("**/*.venv*"))
 )
 
-ENVS = ["mo-hopper-v5", "mo-ant-v5", "mo-humanoid-v5"]
+# Paper Table-4 envs; Hopper/Ant use the 2-objective ids ('-3d' envs are the bare v5 ids).
+ENVS = ["mo-hopper-2d-v4", "mo-ant-2d-v4", "mo-humanoid-v5"]
 CONDITIONS = ["full", "no_lsw", "no_diversity"]
 SEEDS = [1, 2, 3, 4, 5]
 
@@ -111,7 +112,7 @@ def aggregate() -> str:
 def main(
     pilot: bool = False,
     sensitivity: bool = False,
-    envs: str = "mo-hopper-v5,mo-ant-v5,mo-humanoid-v5",
+    envs: str = "mo-hopper-2d-v4,mo-ant-2d-v4,mo-humanoid-v5",
     conditions: str = "full,no_lsw,no_diversity",
     seeds: str = "1,2,3,4,5",
     steps: int = 1_500_000,
