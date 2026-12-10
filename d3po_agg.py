@@ -62,9 +62,6 @@ def main(results_dir: str):
         "| Env | Metric | Cond | Ours | Paper |",
         "|---|---|---|---|---|",
     ]
-    for env, cond, m in per_seed:
-        pass  # per-seed table goes to CSV only
-
     for env in ["mo-hopper-2d-v4", "mo-ant-2d-v4", "mo-humanoid-v5"]:
         for met_key, mname, scale in METRIC_ROWS:
             for cond in CONDITIONS:
