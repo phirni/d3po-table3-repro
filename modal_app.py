@@ -130,7 +130,7 @@ def main(
     specs = [(e, c, s, steps, alpha, lambda_div, norm_obs)
              for e in env_list for c in cond_list for s in seed_list]
     if sensitivity:
-        specs.append(("mo-hopper-v5", "full", 1, steps, 1.0, 0.01, norm_obs))
+        specs.append((ENVS[0], "full", 1, steps, 1.0, 0.01, norm_obs))
     print(f"{len(specs)} run(s)")
     results = run_one.starmap(specs, return_exceptions=True)
     ok = [r for r in results if not isinstance(r, Exception)]
