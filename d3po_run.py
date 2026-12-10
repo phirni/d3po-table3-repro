@@ -28,7 +28,10 @@ CLIP = 0.2
 VF_COEF = 0.5
 MAX_GRAD_NORM = 0.5
 
-VALID_ENVS = ("mo-hopper-v5", "mo-ant-v5", "mo-humanoid-v5")
+# Paper's Table-4 envs: Hopper-2d, Ant-2d (2 objectives, cost folded into the
+# others) and Humanoid-2d (mo-humanoid-v5 is natively 2-objective). The bare
+# mo-hopper-v5 / mo-ant-v5 ids are the paper's 3-objective '-3d' envs.
+VALID_ENVS = ("mo-hopper-2d-v4", "mo-ant-2d-v4", "mo-humanoid-v5")
 VALID_CONDITIONS = ("full", "full_paper", "no_lsw", "no_diversity")
 
 
