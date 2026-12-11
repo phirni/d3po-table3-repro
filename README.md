@@ -146,10 +146,11 @@ SP 0.004 vs 0.003; Hopper -11%, Ant -14%). The claimed ablation effects do NOT
 reproduce from the pinned code: on Humanoid all three conditions are statistically
 indistinguishable at 5 seeds (no_lsw HV 3.72±0.06 vs full 3.70±0.08) with zero
 collapses in 15 runs, against the paper's no_lsw 1.50 / no_div 2.32 with collapse;
-on Ant the ordering reverses. Only Hopper shows the claimed direction. Open confound:
-the pinned code hardcodes lambda_diversity=1.0 where the paper states 0.01 — the
-`no_lsw_paper` arm (no-LSW at the paper's lambda) tests whether the discrepancy is a
-hyperparameter artifact.
+on Ant the ordering reverses. Only Hopper shows the claimed direction. **Decisive
+confound test (see `results/no_lsw_paper.md`): running no-LSW with diversity at the
+paper's stated lambda_div=0.01 instead of the pinned code's 1.0 also does NOT collapse
+(4 seeds: HV 3.72±0.13 x1e5, EU 5.06±0.10 x1e2, SP 0.006±0.003 x1e4, fronts of 6–26
+points) — the falsification holds under both readings of the hyperparameters.**
 
 ## Budget
 
