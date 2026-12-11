@@ -1,0 +1,94 @@
+{
+  "hypervolume": 366720.2946064608,
+  "sparsity": 98.03506466697925,
+  "expected_utility": 502.8442210218414,
+  "n_front": 11,
+  "n_points_hv": 11,
+  "collapsed": false,
+  "ref_point": [
+    -100.0,
+    -100.0
+  ],
+  "eval_gamma": 0.99,
+  "eval_episodes": 1024,
+  "eval_envs": 16,
+  "n_to_select": 2048,
+  "front_preview": [
+    [
+      554.8039199925115,
+      445.75299383208113
+    ],
+    [
+      521.7501576123528,
+      460.0566511253223
+    ],
+    [
+      540.6924138927601,
+      453.05735849836833
+    ],
+    [
+      529.9213934072061,
+      454.5166284574876
+    ],
+    [
+      530.3448779121957,
+      453.9271862919766
+    ],
+    [
+      542.9542646904139,
+      449.66687965182217
+    ],
+    [
+      531.8471530258319,
+      453.4317408835764
+    ],
+    [
+      543.5239430176914,
+      448.1873072106883
+    ],
+    [
+      543.7958010227892,
+      447.14377542212384
+    ],
+    [
+      555.3586751423758,
+      419.21306002480964
+    ],
+    [
+      526.7938313200796,
+      457.6738777720859
+    ]
+  ],
+  "env_id": "mo-humanoid-v5",
+  "condition": "no_lsw_paper",
+  "seed": 4,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 0.01,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 0.01  # patched from 1.0 (no_lsw_paper)",
+    "self.noise_level = 0.1  # patched from 0.1",
+    "adv_mb = w_mb * adv_mb  # ENABLE TO REMOVE LSW (patched: enabled)",
+    "policy_losses = policy_losses * torch.ones_like(torch.abs(w_mb)) # ENABLE FOR LSW (patched: LSW removed, diversity kept)"
+  ],
+  "wall_train_s": 1572.0,
+  "sps": 954.2
+}

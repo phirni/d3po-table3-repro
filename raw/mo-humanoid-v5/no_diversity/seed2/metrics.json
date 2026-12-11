@@ -1,0 +1,92 @@
+{
+  "hypervolume": 377215.7660292682,
+  "sparsity": 36.72592487108095,
+  "expected_utility": 511.3383875253917,
+  "n_front": 11,
+  "n_points_hv": 11,
+  "collapsed": false,
+  "ref_point": [
+    -100.0,
+    -100.0
+  ],
+  "eval_gamma": 0.99,
+  "eval_episodes": 1024,
+  "eval_envs": 16,
+  "n_to_select": 2048,
+  "front_preview": [
+    [
+      572.9058516322193,
+      442.5971351749087
+    ],
+    [
+      559.5061440759946,
+      450.2072674784587
+    ],
+    [
+      576.7184822290199,
+      441.13308258008163
+    ],
+    [
+      543.2702023855924,
+      453.71278847953954
+    ],
+    [
+      569.688758334475,
+      445.4867449816584
+    ],
+    [
+      565.2683226761626,
+      447.149720123579
+    ],
+    [
+      572.9875422895243,
+      442.573334065276
+    ],
+    [
+      536.0904964490699,
+      457.84144541372643
+    ],
+    [
+      536.0309040538323,
+      457.9780429213367
+    ],
+    [
+      539.1133003773913,
+      456.4324148181065
+    ],
+    [
+      544.5613391060203,
+      451.3593988311995
+    ]
+  ],
+  "env_id": "mo-humanoid-v5",
+  "condition": "no_diversity",
+  "seed": 2,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 1.0,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 0.0  # patched from 1.0 (no_diversity)",
+    "self.noise_level = 0.1  # patched from 0.1"
+  ],
+  "wall_train_s": 1700.4,
+  "sps": 882.1
+}

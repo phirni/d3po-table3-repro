@@ -64,3 +64,17 @@ raw/mo-humanoid-v5/full/seed3/model.rl_model filter=lfs diff=lfs merge=lfs -text
 raw/mo-humanoid-v5/full/seed4/model.rl_model filter=lfs diff=lfs merge=lfs -text
 raw/mo-humanoid-v5/full/seed5/model.rl_model filter=lfs diff=lfs merge=lfs -text
 raw/mo-humanoid-v5/no_diversity/seed1/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_diversity/seed2/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_diversity/seed3/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_diversity/seed4/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_diversity/seed5/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw/seed1/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw/seed2/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw/seed3/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw/seed4/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw/seed5/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw_paper/seed1/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw_paper/seed2/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw_paper/seed3/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw_paper/seed4/model.rl_model filter=lfs diff=lfs merge=lfs -text
+raw/mo-humanoid-v5/no_lsw_paper/seed5/model.rl_model filter=lfs diff=lfs merge=lfs -text

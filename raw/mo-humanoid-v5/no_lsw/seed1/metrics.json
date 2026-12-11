@@ -1,0 +1,98 @@
+{
+  "hypervolume": 373365.51109251886,
+  "sparsity": 6.377096179183377,
+  "expected_utility": 511.15015374257734,
+  "n_front": 12,
+  "n_points_hv": 12,
+  "collapsed": false,
+  "ref_point": [
+    -100.0,
+    -100.0
+  ],
+  "eval_gamma": 0.99,
+  "eval_episodes": 1024,
+  "eval_envs": 16,
+  "n_to_select": 2048,
+  "front_preview": [
+    [
+      562.2106224728102,
+      447.34342310502285
+    ],
+    [
+      561.5577443153965,
+      450.15082773244643
+    ],
+    [
+      569.3363598540741,
+      441.80324874940356
+    ],
+    [
+      575.3513312033082,
+      436.6287282663429
+    ],
+    [
+      578.9871503012658,
+      434.42202620099727
+    ],
+    [
+      562.9219765922421,
+      444.9152668158009
+    ],
+    [
+      572.1341021764872,
+      438.7007439336055
+    ],
+    [
+      568.610884651279,
+      442.19623405542785
+    ],
+    [
+      571.1247378336708,
+      440.56205464133507
+    ],
+    [
+      566.7412017998329,
+      443.0585765221119
+    ],
+    [
+      571.7546929836204,
+      439.4883224708097
+    ],
+    [
+      565.7578588157669,
+      443.9899568149515
+    ]
+  ],
+  "env_id": "mo-humanoid-v5",
+  "condition": "no_lsw",
+  "seed": 1,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 1.0,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 1.0  # patched from 1.0 (no_lsw)",
+    "self.noise_level = 0.1  # patched from 0.1",
+    "adv_mb = w_mb * adv_mb  # ENABLE TO REMOVE LSW (patched: enabled)",
+    "policy_losses = policy_losses * torch.ones_like(torch.abs(w_mb)) # ENABLE FOR LSW (patched: LSW removed, diversity kept)"
+  ],
+  "wall_train_s": 1074.7,
+  "sps": 1395.8
+}

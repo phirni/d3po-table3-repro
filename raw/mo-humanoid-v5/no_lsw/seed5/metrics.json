@@ -1,0 +1,82 @@
+{
+  "hypervolume": 366180.9461597082,
+  "sparsity": 70.1553974904436,
+  "expected_utility": 502.71705177189864,
+  "n_front": 8,
+  "n_points_hv": 8,
+  "collapsed": false,
+  "ref_point": [
+    -100.0,
+    -100.0
+  ],
+  "eval_gamma": 0.99,
+  "eval_episodes": 1024,
+  "eval_envs": 16,
+  "n_to_select": 2048,
+  "front_preview": [
+    [
+      522.8224146701292,
+      452.7615753976106
+    ],
+    [
+      542.2341228925078,
+      437.31846318322584
+    ],
+    [
+      534.0095386297766,
+      441.5719085713152
+    ],
+    [
+      525.647247622393,
+      452.01715392593144
+    ],
+    [
+      563.6477447819183,
+      424.25282942916584
+    ],
+    [
+      552.1574564751468,
+      435.9028312675576
+    ],
+    [
+      533.0536129356518,
+      448.84190201034886
+    ],
+    [
+      553.3143082358588,
+      429.1669977243032
+    ]
+  ],
+  "env_id": "mo-humanoid-v5",
+  "condition": "no_lsw",
+  "seed": 5,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 1.0,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 1.0  # patched from 1.0 (no_lsw)",
+    "self.noise_level = 0.1  # patched from 0.1",
+    "adv_mb = w_mb * adv_mb  # ENABLE TO REMOVE LSW (patched: enabled)",
+    "policy_losses = policy_losses * torch.ones_like(torch.abs(w_mb)) # ENABLE FOR LSW (patched: LSW removed, diversity kept)"
+  ],
+  "wall_train_s": 1596.0,
+  "sps": 939.9
+}
