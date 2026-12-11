@@ -141,6 +141,11 @@ nothing.
 
 ## Results (final: 45/45 matrix + 5/5 confound arm) — see `results/table_final.md` and `results/per_seed_final.csv`
 
+Raw per-run artifacts live under `raw/`: for each of the 50 runs (3 envs x 3 conditions
+x 5 seeds, plus the 5-seed `no_lsw_paper` confound arm), `raw/<env>/<condition>/<seed>/`
+contains `metrics.json`, `hparams.json`, `fronts.npz` (per-seed Pareto fronts + returns +
+weights), `model.rl_model`, `eval_results.pkl`, `norm_stats.pkl` and `pareto_archive.pkl`.
+
 Full-condition fidelity reproduces (Humanoid HV 3.70 vs paper 3.76, EU 5.05 vs 5.11,
 SP 0.004 vs 0.003; Hopper -11%, Ant -14%). The claimed ablation effects do NOT
 reproduce from the pinned code: on Humanoid all three conditions are statistically
