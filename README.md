@@ -139,7 +139,7 @@ nothing.
   reference point [-100,-100]; EU = E_ω[ω·G] with Dirichlet ω and γ=0.99 returns; SP is
   spacing over ordered front points; zero SP alone does not certify a good front.
 
-## Results (final: 45/45 matrix + 4/5 confound arm) — see `results/table_final.md` and `results/per_seed_final.csv`
+## Results (final: 45/45 matrix + 5/5 confound arm) — see `results/table_final.md` and `results/per_seed_final.csv`
 
 Full-condition fidelity reproduces (Humanoid HV 3.70 vs paper 3.76, EU 5.05 vs 5.11,
 SP 0.004 vs 0.003; Hopper -11%, Ant -14%). The claimed ablation effects do NOT
@@ -149,7 +149,7 @@ collapses in 15 runs, against the paper's no_lsw 1.50 / no_div 2.32 with collaps
 on Ant the ordering reverses. Only Hopper shows the claimed direction. **Decisive
 confound test (see `results/no_lsw_paper.md`): running no-LSW with diversity at the
 paper's stated lambda_div=0.01 instead of the pinned code's 1.0 also does NOT collapse
-(4 seeds: HV 3.72±0.13 x1e5, EU 5.06±0.10 x1e2, SP 0.006±0.003 x1e4, fronts of 6–26
+(5 seeds: HV 3.69±0.13 x1e5, EU 5.04±0.11 x1e2, SP 0.006±0.003 x1e4, fronts of 6–26
 points) — the falsification holds under both readings of the hyperparameters.**
 
 ## Budget
