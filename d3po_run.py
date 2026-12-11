@@ -32,7 +32,7 @@ MAX_GRAD_NORM = 0.5
 # others) and Humanoid-2d (mo-humanoid-v5 is natively 2-objective). The bare
 # mo-hopper-v5 / mo-ant-v5 ids are the paper's 3-objective '-3d' envs.
 VALID_ENVS = ("mo-hopper-2d-v4", "mo-ant-2d-v4", "mo-humanoid-v5")
-VALID_CONDITIONS = ("full", "full_paper", "no_lsw", "no_diversity")
+VALID_CONDITIONS = ("full", "full_paper", "no_lsw", "no_lsw_paper", "no_diversity")
 
 
 def parse_args():
