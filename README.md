@@ -139,6 +139,18 @@ nothing.
   reference point [-100,-100]; EU = E_ω[ω·G] with Dirichlet ω and γ=0.99 returns; SP is
   spacing over ordered front points; zero SP alone does not certify a good front.
 
+## Results (43/45 runs) — see `results/table_43runs.md` and `results/per_seed_43runs.csv`
+
+Full-condition fidelity reproduces (Humanoid HV 3.70 vs paper 3.76, EU 5.05 vs 5.11,
+SP 0.004 vs 0.003; Hopper -11%, Ant -14%). The claimed ablation effects do NOT
+reproduce from the pinned code: on Humanoid all three conditions are statistically
+indistinguishable at 5 seeds (no_lsw HV 3.72±0.06 vs full 3.70±0.08) with zero
+collapses in 15 runs, against the paper's no_lsw 1.50 / no_div 2.32 with collapse;
+on Ant the ordering reverses. Only Hopper shows the claimed direction. Open confound:
+the pinned code hardcodes lambda_diversity=1.0 where the paper states 0.01 — the
+`no_lsw_paper` arm (no-LSW at the paper's lambda) tests whether the discrepancy is a
+hyperparameter artifact.
+
 ## Budget
 
 CPU-only (the paper itself ran CPU-only; a GPU adds nothing — MuJoCo stepping and a
