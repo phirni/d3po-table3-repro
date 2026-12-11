@@ -1,4 +1,4 @@
-# Table 4 reproduction (ours vs paper) — FINAL, 45/45 matrix runs + 4/5 no_lsw_paper
+# Table 4 reproduction (ours vs paper) — FINAL, 45/45 matrix runs + 5/5 no_lsw_paper
 
 Scale: HV x1e5, EU x1e2; SP x1e4 (Humanoid), x1e2 (Hopper), x1e3 (Ant).
 Ours = mean +/- std over 5 seeds. Setup: pinned code @ a119ee1a, 1.5e6 steps,
@@ -43,8 +43,8 @@ COLLAPSED = any seed's front <=1 unique point (paper's 0* = collapse). No cell i
    all three metrics), Humanoid NO (all conditions statistically indistinguishable).
 3. Claimed ablation collapse on Humanoid: NOT REPRODUCED — zero collapses in 45 runs;
    fronts of 4-93 points throughout.
-4. Confound test at the paper's stated lambda_div=0.01 (no_lsw_paper, 4/5 seeds):
-   HV 3.72 ± 0.13 x1e5, EU 5.06 ± 0.10 x1e2, SP 0.006 ± 0.003 x1e4 — no collapse.
+4. Confound test at the paper's stated lambda_div=0.01 (no_lsw_paper, 5/5 seeds):
+   HV 3.69 ± 0.13 x1e5, EU 5.04 ± 0.11 x1e2, SP 0.006 ± 0.003 x1e4 — no collapse.
    The falsification holds under both readings of the hyperparameters.
 
 See per_seed_final.csv for seed-level identities and no_lsw_paper.md for the confound test.
