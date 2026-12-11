@@ -7,10 +7,10 @@ missing (repo not at the pinned commit), it refuses loudly instead of
 silently patching nothing.
 """
 
+import os
+
 PINNED_COMMIT = "a119ee1a9728c6cbd1c4336e65a80a681d2c9372"
 PPO_PY = os.path.join("ppo", "ppo.py")
-
-import os
 
 # Byte-exact lines from ppo/ppo.py @ a119ee1a (update_policy).
 OLD_LAMBDA = "        self.lambda_diversity = 1.0\n"
