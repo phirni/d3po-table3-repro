@@ -31,7 +31,7 @@ def apply_to_repo(repo_dir: str, condition: str, lambda_div: float, noise: float
                        diversity KEPT on (App. D: "we do not remove the diversity loss")
       - no_diversity:  lambda_diversity = 0, LSW kept
     """
-    if condition not in ("full", "full_paper", "no_lsw", "no_diversity"):
+    if condition not in ("full", "full_paper", "no_lsw", "no_lsw_paper", "no_diversity"):
         raise ValueError(f"unknown condition {condition!r}")
 
     path = os.path.join(repo_dir, PPO_PY)
@@ -46,7 +46,7 @@ def apply_to_repo(repo_dir: str, condition: str, lambda_div: float, noise: float
         ),
         (OLD_NOISE, f"        self.noise_level = {noise!r}  # patched from 0.1\n"),
     ]
-    if condition == "no_lsw":
+    if condition in ("no_lsw", "no_lsw_paper"):
         edits.append(
             (
                 OLD_NO_LSW_ENABLE,
