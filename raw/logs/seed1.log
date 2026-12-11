@@ -1,0 +1,153 @@
+nohup: ignoring input
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/cherieaadya/main/ap-riHnXmNhLTgWZpUVadc2rs
+✓ Created objects.
+├── ✓ Uploaded /home/adya/hf_neurips/d3po/d3po-table3-repro/modal_app.py
+├── ✓ Uploaded /home/adya/hf_neurips/d3po/d3po-table3-repro
+├── ✓ Created Function run_one.
+└── ✓ Created Function aggregate.
+1 run(s)
+step=1482264, episodic_return=[433.28943 306.28394]
+global_step=1482312, episodic_return=[467.9795 362.7975]
+global_step=1482636, episodic_return=[485.65598 393.21054]
+global_step=1482732, episodic_return=[372.44348 282.25296]
+global_step=1482800, episodic_return=[386.86755 284.31732]
+global_step=1483068, episodic_return=[516.4928 385.6946]
+global_step=1483252, episodic_return=[423.19876 324.91772]
+global_step=1483340, episodic_return=[398.0117  305.15756]
+global_step=1483384, episodic_return=[451.06213 317.44357]
+global_step=1483792, episodic_return=[425.7179  347.09613]
+global_step=1484092, episodic_return=[435.57205 356.31348]
+global_step=1484116, episodic_return=[467.95966 338.696  ]
+global_step=1484136, episodic_return=[484.15903 360.45398]
+global_step=1484252, episodic_return=[381.7329  274.81662]
+global_step=1484376, episodic_return=[272.3537  202.67622]
+global_step=1484632, episodic_return=[391.7211  284.28738]
+global_step=1484644, episodic_return=[351.59775 245.6033 ]
+global_step=1484664, episodic_return=[416.33496 301.86356]
+global_step=1484992, episodic_return=[438.60483 316.07367]
+global_step=1485312, episodic_return=[448.80246 326.19693]
+global_step=1485352, episodic_return=[456.00308 341.94998]
+global_step=1485456, episodic_return=[467.90094 354.06274]
+global_step=1485768, episodic_return=[440.26712 357.76147]
+global_step=1486032, episodic_return=[402.14328 346.33075]
+global_step=1486328, episodic_return=[424.3834  301.67126]
+global_step=1486432, episodic_return=[497.17307 378.41068]
+global_step=1486560, episodic_return=[510.00888 397.29123]
+global_step=1486564, episodic_return=[414.77255 300.33945]
+global_step=1487112, episodic_return=[425.14127 296.43872]
+global_step=1487324, episodic_return=[458.25037 377.7799 ]
+global_step=1487408, episodic_return=[477.11444 360.5002 ]
+global_step=1487520, episodic_return=[338.00058 260.34583]
+global_step=1487652, episodic_return=[525.89886 396.435  ]
+global_step=1487756, episodic_return=[353.4366  265.62436]
+global_step=1487776, episodic_return=[333.62524 238.82207]
+global_step=1487916, episodic_return=[351.55942 252.30118]
+global_step=1488240, episodic_return=[411.54523 310.191  ]
+global_step=1488404, episodic_return=[433.8767 321.8911]
+global_step=1488476, episodic_return=[459.76816 336.22482]
+global_step=1488652, episodic_return=[442.85565 350.0594 ]
+global_step=1488712, episodic_return=[376.54654 284.41397]
+global_step=1489144, episodic_return=[354.26532 292.25244]
+global_step=1489232, episodic_return=[470.29456 347.86902]
+global_step=1489420, episodic_return=[451.3224  333.81143]
+global_step=1489720, episodic_return=[339.21817 300.1014 ]
+global_step=1489784, episodic_return=[518.7353  402.44186]
+global_step=1489980, episodic_return=[412.94672 303.4876 ]
+global_step=1490184, episodic_return=[493.5878  386.17245]
+global_step=1490212, episodic_return=[385.82486 291.04968]
+global_step=1490244, episodic_return=[380.26984 277.97583]
+global_step=1490848, episodic_return=[437.18536 321.57132]
+global_step=1490860, episodic_return=[446.5957  334.04276]
+global_step=1490920, episodic_return=[504.98325 367.37604]
+global_step=1490948, episodic_return=[469.3817  332.81165]
+global_step=1491404, episodic_return=[371.37054 310.73016]
+global_step=1491464, episodic_return=[364.31662 298.1469 ]
+global_step=1491468, episodic_return=[391.41693 303.03577]
+global_step=1491572, episodic_return=[453.05194 347.2856 ]
+global_step=1491860, episodic_return=[388.7899  266.24106]
+global_step=1492332, episodic_return=[469.3328 374.4296]
+global_step=1492340, episodic_return=[460.35327 369.7725 ]
+global_step=1492448, episodic_return=[482.25583 364.62576]
+global_step=1492492, episodic_return=[443.92072 321.5222 ]
+global_step=1492876, episodic_return=[287.49945 256.2024 ]
+global_step=1492968, episodic_return=[432.6093 325.9127]
+global_step=1493072, episodic_return=[447.27652 348.30157]
+global_step=1493272, episodic_return=[492.46716 350.71667]
+global_step=1493488, episodic_return=[388.2189 295.7182]
+global_step=1493716, episodic_return=[490.05917 357.22617]
+global_step=1493752, episodic_return=[450.83102 331.47232]
+global_step=1493992, episodic_return=[397.0608  293.12753]
+global_step=1494304, episodic_return=[499.03543 383.50677]
+global_step=1494420, episodic_return=[451.37173 326.3525 ]
+global_step=1494744, episodic_return=[491.20377 384.60297]
+global_step=1494908, episodic_return=[491.383   369.39926]
+global_step=1495220, episodic_return=[494.92578 366.35757]
+global_step=1495288, episodic_return=[467.49026 367.26874]
+global_step=1495604, episodic_return=[438.94238 337.3223 ]
+global_step=1495616, episodic_return=[488.46198 364.27933]
+global_step=1496012, episodic_return=[455.40338 359.87485]
+global_step=1496144, episodic_return=[465.7722  366.94055]
+global_step=1496224, episodic_return=[443.09753 318.1315 ]
+global_step=1496656, episodic_return=[422.38846 333.70105]
+global_step=1496728, episodic_return=[452.84583 356.11227]
+global_step=1497160, episodic_return=[360.75217 265.48233]
+global_step=1497328, episodic_return=[506.19788 384.36084]
+global_step=1497408, episodic_return=[431.17267 337.74918]
+global_step=1497440, episodic_return=[450.38217 354.9014 ]
+global_step=1497608, episodic_return=[356.3334  273.10648]
+global_step=1498064, episodic_return=[465.3907  339.28348]
+global_step=1498128, episodic_return=[400.02628 297.8363 ]
+global_step=1498164, episodic_return=[459.73203 350.5647 ]
+global_step=1498220, episodic_return=[462.47443 355.47318]
+global_step=1498620, episodic_return=[338.9439 296.754 ]
+global_step=1498672, episodic_return=[431.90665 316.38977]
+global_step=1498768, episodic_return=[392.45447 311.43927]
+global_step=1499056, episodic_return=[474.29602 368.07016]
+Training completed. Total steps: 1499136
+[train] done: 1271s wall, 1180 steps/s
+[metrics] {"env_id": "mo-humanoid-v5", "condition": "no_lsw_paper", "seed": 1, "hypervolume": 359143.1397280213, "expected_utility": 495.48863230572937, "sparsity": 73.10421431597457, "n_front": 7, "collapsed": false}
+finished: 1 ok, 0 failed
+  mo-humanoid-v5/no_lsw_paper/seed1: HV=359143 EU=495.489 SP=73.1042 front=7 collapsed=False
+# Table 4 reproduction (ours vs paper)
+
+Scale: HV x1e5, EU x1e2; SP x1e4 (Humanoid), x1e2 (Hopper), x1e3 (Ant).
+Ours = mean +/- std over completed seeds; COLLAPSED marks cells where any
+seed's front has <=1 unique point (paper's 0* = collapse).
+
+| Env | Metric | Cond | Ours | Paper |
+|---|---|---|---|---|
+| mo-hopper-2d-v4 | HV | full | 1.15 ± 0.06 (n=5) | 1.30 ± 0.03 |
+| mo-hopper-2d-v4 | HV | no_lsw | 0.97 ± 0.18 (n=5) | 1.23 ± 0.03 |
+| mo-hopper-2d-v4 | HV | no_diversity | 1.07 ± 0.27 (n=5) | 1.22 ± 0.06 |
+| mo-hopper-2d-v4 | EU | full | 2.27 ± 0.09 (n=5) | 2.47 ± 0.01 |
+| mo-hopper-2d-v4 | EU | no_lsw | 2.05 ± 0.29 (n=5) | 2.38 ± 0.05 |
+| mo-hopper-2d-v4 | EU | no_diversity | 2.13 ± 0.41 (n=5) | 2.42 ± 0.05 |
+| mo-hopper-2d-v4 | SP | full | 0.850 ± 0.923 (n=5) | 0.260 ± 0.310 |
+| mo-hopper-2d-v4 | SP | no_lsw | 0.126 ± 0.083 (n=5) | 0.080 ± 0.020 |
+| mo-hopper-2d-v4 | SP | no_diversity | 2.445 ± 3.935 (n=5) | 0.040 ± 0.020 |
+| mo-ant-2d-v4 | HV | full | 1.64 ± 0.18 (n=5) | 1.91 ± 0.18 |
+| mo-ant-2d-v4 | HV | no_lsw | 1.86 ± 0.30 (n=5) | 1.53 ± 0.11 |
+| mo-ant-2d-v4 | HV | no_diversity | 2.12 ± 0.27 (n=5) | 1.86 ± 0.07 |
+| mo-ant-2d-v4 | EU | full | 2.84 ± 0.21 (n=5) | 3.14 ± 0.21 |
+| mo-ant-2d-v4 | EU | no_lsw | 3.05 ± 0.30 (n=5) | 2.71 ± 0.13 |
+| mo-ant-2d-v4 | EU | no_diversity | 3.37 ± 0.26 (n=5) | 3.09 ± 0.06 |
+| mo-ant-2d-v4 | SP | full | 0.210 ± 0.071 (n=5) | 0.660 ± 0.400 |
+| mo-ant-2d-v4 | SP | no_lsw | 0.391 ± 0.108 (n=5) | 0.180 ± 0.070 |
+| mo-ant-2d-v4 | SP | no_diversity | 0.542 ± 0.299 (n=5) | 0.360 ± 0.090 |
+| mo-humanoid-v5 | HV | full | 3.70 ± 0.08 (n=5) | 3.76 ± 0.11 |
+| mo-humanoid-v5 | HV | no_lsw | 3.72 ± 0.06 (n=5) | 1.50 ± 0.17 |
+| mo-humanoid-v5 | HV | no_diversity | 3.78 ± 0.08 (n=5) | 2.32 ± 0.05 |
+| mo-humanoid-v5 | EU | full | 5.05 ± 0.05 (n=5) | 5.11 ± 0.09 |
+| mo-humanoid-v5 | EU | no_lsw | 5.10 ± 0.05 (n=5) | 2.87 ± 0.22 |
+| mo-humanoid-v5 | EU | no_diversity | 5.10 ± 0.06 (n=5) | 3.83 ± 0.05 |
+| mo-humanoid-v5 | SP | full | 0.004 ± 0.003 (n=5) | 0.003 ± 0.001 |
+| mo-humanoid-v5 | SP | no_lsw | 0.004 ± 0.002 (n=5) | 0.000 (0* collapse) |
+| mo-humanoid-v5 | SP | no_diversity | 0.003 ± 0.001 (n=5) | 0.000 (0* collapse) |
+
+[agg] 50 runs aggregated -> table.md, table.csv
+
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/cherieaadya/main/ap-riHnXmNhLTgWZpUVadc2rs
