@@ -1,0 +1,96 @@
+{
+  "hypervolume": 192323.98219583236,
+  "sparsity": 1101.1345876579023,
+  "expected_utility": 322.441891132555,
+  "n_front": 12,
+  "n_points_hv": 12,
+  "collapsed": false,
+  "ref_point": [
+    -100.0,
+    -100.0
+  ],
+  "eval_gamma": 0.99,
+  "eval_episodes": 1024,
+  "eval_envs": 16,
+  "n_to_select": 2048,
+  "front_preview": [
+    [
+      290.13970303553975,
+      315.6069882394249
+    ],
+    [
+      207.5236299262297,
+      374.77028363701515
+    ],
+    [
+      233.96020835568024,
+      366.78124895343086
+    ],
+    [
+      263.6049630513062,
+      339.8957624987665
+    ],
+    [
+      310.23534859211594,
+      304.2470404267331
+    ],
+    [
+      291.052780956509,
+      308.4064341724467
+    ],
+    [
+      267.262755249243,
+      325.8379504748099
+    ],
+    [
+      221.84845343902722,
+      368.0463033609728
+    ],
+    [
+      238.14803259354943,
+      356.76957576931545
+    ],
+    [
+      314.8986378481251,
+      205.29828111649016
+    ],
+    [
+      211.01356871870325,
+      373.09504907908104
+    ],
+    [
+      251.25961022176196,
+      356.46513963866755
+    ]
+  ],
+  "env_id": "mo-ant-2d-v4",
+  "condition": "no_diversity",
+  "seed": 3,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 1.0,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 0.0  # patched from 1.0 (no_diversity)",
+    "self.noise_level = 0.1  # patched from 0.1"
+  ],
+  "wall_train_s": 1092.6,
+  "sps": 1372.8
+}

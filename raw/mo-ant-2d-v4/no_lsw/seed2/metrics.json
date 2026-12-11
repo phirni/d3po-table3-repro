@@ -1,0 +1,110 @@
+{
+  "hypervolume": 174749.83144521478,
+  "sparsity": 522.1166631903188,
+  "expected_utility": 295.9562451186561,
+  "n_front": 15,
+  "n_points_hv": 15,
+  "collapsed": false,
+  "ref_point": [
+    -100.0,
+    -100.0
+  ],
+  "eval_gamma": 0.99,
+  "eval_episodes": 1024,
+  "eval_envs": 16,
+  "n_to_select": 2048,
+  "front_preview": [
+    [
+      276.51491477881865,
+      280.64050629982813
+    ],
+    [
+      130.55942821324894,
+      306.8516453675321
+    ],
+    [
+      201.16248060523552,
+      300.1114137215219
+    ],
+    [
+      292.7885008667655,
+      248.01560629198377
+    ],
+    [
+      329.46911760494095,
+      192.43611727692817
+    ],
+    [
+      256.3234213875155,
+      284.6089086450561
+    ],
+    [
+      288.17979283569434,
+      255.28473389737616
+    ],
+    [
+      181.58663787187226,
+      305.88791725033167
+    ],
+    [
+      321.2982995432236,
+      198.63311303191543
+    ],
+    [
+      313.1920385011854,
+      243.39225464325094
+    ],
+    [
+      238.1843712183969,
+      297.06177545409497
+    ],
+    [
+      171.8398694320406,
+      306.55983906654717
+    ],
+    [
+      122.27461013318717,
+      318.8578501840265
+    ],
+    [
+      338.7655480159253,
+      186.76575965008416
+    ],
+    [
+      319.4071202462002,
+      216.84082952546646
+    ]
+  ],
+  "env_id": "mo-ant-2d-v4",
+  "condition": "no_lsw",
+  "seed": 2,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 1.0,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 1.0  # patched from 1.0 (no_lsw)",
+    "self.noise_level = 0.1  # patched from 0.1",
+    "adv_mb = w_mb * adv_mb  # ENABLE TO REMOVE LSW (patched: enabled)",
+    "policy_losses = policy_losses * torch.ones_like(torch.abs(w_mb)) # ENABLE FOR LSW (patched: LSW removed, diversity kept)"
+  ],
+  "wall_train_s": 1012.7,
+  "sps": 1481.2
+}

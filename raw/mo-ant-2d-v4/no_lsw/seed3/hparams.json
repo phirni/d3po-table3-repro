@@ -1,0 +1,33 @@
+{
+  "env_id": "mo-ant-2d-v4",
+  "condition": "no_lsw",
+  "seed": 3,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 1.0,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "eval_gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 1.0  # patched from 1.0 (no_lsw)",
+    "self.noise_level = 0.1  # patched from 0.1",
+    "adv_mb = w_mb * adv_mb  # ENABLE TO REMOVE LSW (patched: enabled)",
+    "policy_losses = policy_losses * torch.ones_like(torch.abs(w_mb)) # ENABLE FOR LSW (patched: LSW removed, diversity kept)"
+  ]
+}

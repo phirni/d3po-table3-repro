@@ -1,0 +1,126 @@
+{
+  "hypervolume": 193392.5309738307,
+  "sparsity": 433.208753007088,
+  "expected_utility": 316.64967507932386,
+  "n_front": 19,
+  "n_points_hv": 19,
+  "collapsed": false,
+  "ref_point": [
+    -100.0,
+    -100.0
+  ],
+  "eval_gamma": 0.99,
+  "eval_episodes": 1024,
+  "eval_envs": 16,
+  "n_to_select": 2048,
+  "front_preview": [
+    [
+      221.271573012969,
+      346.5352096305565
+    ],
+    [
+      157.21111484640997,
+      357.46547834278743
+    ],
+    [
+      249.61488722868893,
+      313.09233231137046
+    ],
+    [
+      261.30904152497624,
+      295.8249749099563
+    ],
+    [
+      256.025524557078,
+      310.7089551168374
+    ],
+    [
+      317.43976551299136,
+      213.2748292039321
+    ],
+    [
+      210.09273525797727,
+      350.0894359034183
+    ],
+    [
+      326.2939237643697,
+      200.33372849821694
+    ],
+    [
+      337.04420316426757,
+      196.70442231658672
+    ],
+    [
+      325.13118394787557,
+      209.12142602668786
+    ],
+    [
+      307.0391455892594,
+      285.5299872862635
+    ],
+    [
+      232.62848394328927,
+      343.9132788756503
+    ],
+    [
+      310.7946394831312,
+      242.61174252502127
+    ],
+    [
+      316.92982878906514,
+      233.12395475428391
+    ],
+    [
+      347.1018260893315,
+      196.27699258636457
+    ],
+    [
+      234.79199570211182,
+      313.14027536679953
+    ],
+    [
+      167.27115244487467,
+      357.3970405027191
+    ],
+    [
+      259.61163046917443,
+      297.05368032064075
+    ],
+    [
+      272.94224168153914,
+      290.39407992215104
+    ]
+  ],
+  "env_id": "mo-ant-2d-v4",
+  "condition": "no_lsw",
+  "seed": 5,
+  "steps": 1500000,
+  "alpha": 0.1,
+  "lambda_div": 1.0,
+  "noise": 0.1,
+  "norm_obs": true,
+  "num_envs": 4,
+  "num_rollout_steps": 2048,
+  "update_epochs": 10,
+  "num_minibatches": 32,
+  "lr": 0.0003,
+  "train_gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.0,
+  "vf_coef": 0.5,
+  "normalize_advantages": true,
+  "normalize_rewards": true,
+  "clip_vf": false,
+  "max_grad_norm": 0.5,
+  "anneal_lr": false,
+  "repo_commit": "a119ee1a9728c6cbd1c4336e65a80a681d2c9372",
+  "patch": [
+    "self.lambda_diversity = 1.0  # patched from 1.0 (no_lsw)",
+    "self.noise_level = 0.1  # patched from 0.1",
+    "adv_mb = w_mb * adv_mb  # ENABLE TO REMOVE LSW (patched: enabled)",
+    "policy_losses = policy_losses * torch.ones_like(torch.abs(w_mb)) # ENABLE FOR LSW (patched: LSW removed, diversity kept)"
+  ],
+  "wall_train_s": 1016.5,
+  "sps": 1475.6
+}
