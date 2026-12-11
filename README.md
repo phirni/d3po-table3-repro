@@ -139,7 +139,7 @@ nothing.
   reference point [-100,-100]; EU = E_ω[ω·G] with Dirichlet ω and γ=0.99 returns; SP is
   spacing over ordered front points; zero SP alone does not certify a good front.
 
-## Results (43/45 runs) — see `results/table_43runs.md` and `results/per_seed_43runs.csv`
+## Results (final: 45/45 matrix + 4/5 confound arm) — see `results/table_final.md` and `results/per_seed_final.csv`
 
 Full-condition fidelity reproduces (Humanoid HV 3.70 vs paper 3.76, EU 5.05 vs 5.11,
 SP 0.004 vs 0.003; Hopper -11%, Ant -14%). The claimed ablation effects do NOT
